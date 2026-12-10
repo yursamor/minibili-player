@@ -1,0 +1,84 @@
+{
+  "name": "@yursamor/bili-player",
+  "version": "0.1.0",
+  "description": "A Bilibili-style HTML5 video player with built-in Canvas danmaku engine and mp4box-powered MSE segmented MP4 streaming.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./vue": {
+      "types": "./dist/vue.d.ts",
+      "import": "./dist/vue.js",
+      "require": "./dist/vue.cjs"
+    },
+    "./style.css": "./dist/style.css"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": [
+    "*.css"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yursamor/minibili-player.git"
+  },
+  "homepage": "https://github.com/yursamor/minibili-player#readme",
+  "bugs": {
+    "url": "https://github.com/yursamor/minibili-player/issues"
+  },
+  "keywords": [
+    "bilibili",
+    "player",
+    "video-player",
+    "danmaku",
+    "barrage",
+    "mse",
+    "mp4",
+    "fmp4",
+    "vue",
+    "html5-video"
+  ],
+  "author": "yursamor",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "format": "prettier --write \"src/**/*.{ts,css}\" \"demo/**/*.{ts,html}\"",
+    "format:check": "prettier --check \"src/**/*.{ts,css}\" \"demo/**/*.{ts,html}\"",
+    "prepublishOnly": "npm run typecheck && npm run test && npm run build"
+  },
+  "dependencies": {
+    "mp4box": "^2.6.0"
+  },
+  "peerDependencies": {
+    "vue": ">=3.0.0"
+  },
+  "peerDependenciesMeta": {
+    "vue": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "prettier": "^3.6.2",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.0",
+    "vite-plugin-dts": "^4.5.3",
+    "vitest": "^3.0.9",
+    "vue": "^3.5.13"
+  }
+}

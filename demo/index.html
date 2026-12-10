@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@yursamor/bili-player Demo</title>
+    <style>
+      body {
+        margin: 0;
+        background: #f6f7f8;
+        font-family:
+          -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+        color: #18191c;
+      }
+      .demo-page {
+        max-width: 1020px;
+        margin: 24px auto;
+        padding: 0 16px;
+      }
+      .demo-page.is-wide {
+        max-width: 1320px;
+      }
+      .demo-title {
+        font-size: 20px;
+        font-weight: 500;
+        margin: 0 0 14px;
+      }
+      .demo-toolbar {
+        margin-top: 16px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        align-items: center;
+      }
+      .demo-btn {
+        height: 32px;
+        padding: 0 12px;
+        border-radius: 6px;
+        border: 1px solid #d9dce0;
+        background: #fff;
+        color: #18191c;
+        cursor: pointer;
+        font-size: 13px;
+      }
+      .demo-btn:hover {
+        border-color: #00aeec;
+        color: #00aeec;
+      }
+      .demo-log {
+        margin-top: 14px;
+        padding: 12px;
+        border-radius: 8px;
+        background: #fff;
+        border: 1px solid #e3e5e7;
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 12px;
+        max-height: 180px;
+        overflow-y: auto;
+        white-space: pre-wrap;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="demoPage" class="demo-page">
+      <h1 class="demo-title">@yursamor/bili-player — Bilibili 同款播放器 + MSE 分片 + 内置弹幕</h1>
+      <div id="playerHost"></div>
+      <div class="demo-toolbar">
+        <button id="btnToggleAuth" class="demo-btn">切换 登录/未登录 弹幕栏</button>
+        <button id="btnToggleStats" class="demo-btn">开关 视频统计信息</button>
+        <button id="btnFireDanmu" class="demo-btn">发射测试弹幕</button>
+      </div>
+      <div id="demoLog" class="demo-log">Ready...</div>
+    </div>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>
